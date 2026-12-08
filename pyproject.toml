@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rockhounds"
+version = "0.1.0"
+description = "Offline probabilistic field rock and mineral identifier compiled to finite-domain d-DNNF circuits"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+    { name = "Alan Oursland", email = "alan.oursland@gmail.com" },
+]
+dependencies = [
+    "modenexus>=0.3.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+rockhounds-build = "rockhounds.build:main"
+rockhounds = "rockhounds.identify:main"
+
+[tool.setuptools.packages.find]
+include = ["rockhounds*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

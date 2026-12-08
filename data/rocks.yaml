@@ -1,0 +1,477 @@
+# Character matrix: what each rock/mineral CAN look like in the field.
+#
+# This is the artifact the authoring pipeline produces and a human reviews.
+# Each entry lists the character values that specimen may legitimately show.
+# Omitting a character means "unconstrained" -- any value is consistent.
+#
+# `prior` is a relative encounter weight for a casual person picking up a rock
+# outdoors, NOT crustal abundance. Common roadside rocks outrank pretty minerals.
+# These weights matter: they are what stops the app proposing galena for every
+# grey pebble.
+#
+# hardness bands map to the scratch tests in characters.yaml:
+#   very_soft = fingernail marks it      (Mohs < 2.5)
+#   soft      = coin marks it            (2.5 - 3.5)
+#   medium    = steel key marks it       (3.5 - 5.5)
+#   hard      = nothing marks it         (> 5.5)
+#
+# STATUS: demonstration data, assembled from standard field-guide characters.
+# Adequate to exercise and evaluate the pipeline; needs review by a geologist
+# before anyone ships it. Entries flagged `# check` are the ones I am least
+# confident about.
+
+granite:
+  prior: 10
+  hardness: [hard]
+  appearance: [speckled_grains, crystals_in_finer_rock]
+  main_colour: [white_or_clear, grey, pink, many_colours]
+  shine: [glassy, dull_earthy]
+  heft: [average]
+  broken_edge: [rough_blocky, flat_shiny_faces]
+  holes: [none]
+  feel: [rough]
+  found_where: [mountain_or_cliff, roadcut_or_quarry, beach_or_river, field_or_soil, desert, unknown]
+  magnetic: ["no"]
+
+basalt:
+  prior: 10
+  hardness: [medium, hard]
+  appearance: [one_solid_material, crystals_in_finer_rock]
+  main_colour: [black, grey]
+  shine: [dull_earthy]
+  heft: [average, heavy_for_size]
+  broken_edge: [rough_blocky]
+  holes: [none, small_holes]
+  feel: [rough, smooth]
+  found_where: [volcanic_area, mountain_or_cliff, roadcut_or_quarry, beach_or_river, field_or_soil, unknown]
+  magnetic: ["yes", "no"]        # fine magnetite content often deflects a compass
+
+gabbro:
+  prior: 2
+  hardness: [hard]
+  appearance: [speckled_grains]
+  main_colour: [black, grey]
+  shine: [glassy, dull_earthy]
+  heft: [average, heavy_for_size]
+  broken_edge: [rough_blocky, flat_shiny_faces]
+  holes: [none]
+  feel: [rough]
+  magnetic: ["yes", "no"]
+
+rhyolite:
+  prior: 3
+  hardness: [hard]
+  appearance: [one_solid_material, crystals_in_finer_rock]
+  main_colour: [pink, grey, white_or_clear, red_or_brown]
+  shine: [dull_earthy]
+  heft: [average]
+  broken_edge: [rough_blocky]
+  holes: [none, small_holes]
+  feel: [rough]
+  found_where: [volcanic_area, mountain_or_cliff, roadcut_or_quarry, desert, unknown]
+
+andesite:
+  prior: 3
+  hardness: [medium, hard]
+  appearance: [one_solid_material, crystals_in_finer_rock]
+  main_colour: [grey, red_or_brown]
+  shine: [dull_earthy]
+  heft: [average]
+  broken_edge: [rough_blocky]
+  holes: [none, small_holes]
+  feel: [rough]
+
+obsidian:
+  prior: 2
+  hardness: [medium, hard]
+  appearance: [glassy_smooth, one_solid_material]
+  main_colour: [black]
+  shine: [glassy]
+  heft: [average]
+  broken_edge: [curved_shell_shaped]
+  holes: [none]
+  feel: [smooth]
+  found_where: [volcanic_area, mountain_or_cliff, desert, unknown]
+  magnetic: ["no"]
+
+pumice:
+  prior: 2
+  hardness: [very_soft, soft, medium]     # frothy glass, crushes easily
+  appearance: [one_solid_material]
+  main_colour: [white_or_clear, grey, yellow_or_tan]
+  shine: [dull_earthy]
+  heft: [light_for_size]
+  broken_edge: [crumbles_to_grains, rough_blocky]
+  holes: [very_bubbly]
+  feel: [rough, gritty]
+  found_where: [volcanic_area, beach_or_river, desert, unknown]
+
+scoria:
+  prior: 2
+  hardness: [medium, hard]
+  appearance: [one_solid_material]
+  main_colour: [red_or_brown, black]
+  shine: [dull_earthy]
+  heft: [light_for_size, average]
+  broken_edge: [rough_blocky]
+  holes: [very_bubbly, small_holes]
+  feel: [rough]
+  found_where: [volcanic_area, roadcut_or_quarry, unknown]
+
+sandstone:
+  prior: 9
+  hardness: [soft, medium, hard]          # cement strength varies wildly  # check
+  appearance: [sandy_grains, layered_striped]
+  main_colour: [yellow_or_tan, red_or_brown, white_or_clear, grey]
+  shine: [dull_earthy]
+  heft: [average, light_for_size]
+  broken_edge: [crumbles_to_grains, rough_blocky]
+  holes: [none, small_holes]
+  feel: [gritty, rough]
+  found_where: [mountain_or_cliff, roadcut_or_quarry, desert, beach_or_river, field_or_soil, unknown]
+
+shale:
+  prior: 7
+  # Slate is metamorphosed shale and is distinctly harder -- a coin marks shale
+  # but usually not slate. This is the field distinction between the two, so the
+  # bands must not overlap on `medium` or nothing can separate them.
+  hardness: [very_soft, soft]
+  appearance: [layered_striped, one_solid_material]
+  main_colour: [grey, black, red_or_brown]
+  shine: [dull_earthy]
+  heft: [average]
+  broken_edge: [splits_into_sheets, crumbles_to_grains]
+  holes: [none]
+  feel: [smooth, rough]
+  found_where: [roadcut_or_quarry, mountain_or_cliff, beach_or_river, field_or_soil, unknown]
+
+limestone:
+  prior: 8
+  hardness: [soft]                        # calcite, a coin marks it
+  appearance: [one_solid_material, layered_striped]
+  main_colour: [grey, white_or_clear, yellow_or_tan]
+  shine: [dull_earthy]
+  heft: [average]
+  broken_edge: [rough_blocky, crumbles_to_grains]
+  holes: [none, small_holes]
+  feel: [rough, smooth]
+  found_where: [mountain_or_cliff, roadcut_or_quarry, beach_or_river, field_or_soil, unknown]
+
+conglomerate:
+  prior: 3
+  hardness: [soft, medium, hard]
+  appearance: [pebbles_in_matrix]
+  main_colour: [many_colours, yellow_or_tan, red_or_brown, grey]
+  shine: [dull_earthy]
+  heft: [average]
+  broken_edge: [rough_blocky, crumbles_to_grains]
+  feel: [rough, gritty]
+  found_where: [beach_or_river, roadcut_or_quarry, mountain_or_cliff, unknown]
+
+breccia:
+  prior: 2
+  hardness: [soft, medium, hard]
+  appearance: [pebbles_in_matrix]
+  main_colour: [many_colours, red_or_brown, grey]
+  shine: [dull_earthy]
+  heft: [average]
+  broken_edge: [rough_blocky]
+  feel: [rough]
+
+chert:
+  prior: 4
+  hardness: [hard]
+  appearance: [one_solid_material]
+  main_colour: [grey, black, white_or_clear, yellow_or_tan, red_or_brown]
+  shine: [waxy_greasy, dull_earthy, glassy]
+  heft: [average]
+  broken_edge: [curved_shell_shaped, rough_blocky]
+  holes: [none]
+  feel: [smooth]
+  magnetic: ["no"]
+
+coal:
+  prior: 2
+  hardness: [very_soft, soft]
+  appearance: [one_solid_material, layered_striped]
+  main_colour: [black]
+  shine: [dull_earthy, glassy]
+  heft: [light_for_size]
+  broken_edge: [rough_blocky, crumbles_to_grains, curved_shell_shaped]
+  holes: [none]
+  feel: [smooth, rough]
+  found_where: [roadcut_or_quarry, beach_or_river, field_or_soil, unknown]
+  magnetic: ["no"]
+
+quartzite:
+  prior: 5
+  hardness: [hard]
+  appearance: [one_solid_material, sandy_grains]
+  main_colour: [white_or_clear, grey, pink, red_or_brown]
+  shine: [glassy, dull_earthy]
+  heft: [average]
+  broken_edge: [rough_blocky, curved_shell_shaped]
+  holes: [none]
+  feel: [rough, smooth]
+  magnetic: ["no"]
+
+marble:
+  prior: 2
+  hardness: [soft]
+  appearance: [one_solid_material, layered_striped]
+  main_colour: [white_or_clear, grey, pink]
+  shine: [glassy, dull_earthy]
+  heft: [average]
+  broken_edge: [rough_blocky, flat_shiny_faces]
+  holes: [none]
+  feel: [smooth, rough]
+  magnetic: ["no"]
+
+slate:
+  prior: 4
+  hardness: [soft, medium]
+  appearance: [layered_striped, one_solid_material]
+  main_colour: [grey, black, green, red_or_brown]
+  shine: [dull_earthy, pearly_silky]
+  heft: [average]
+  broken_edge: [splits_into_sheets]
+  holes: [none]
+  feel: [smooth]
+  found_where: [mountain_or_cliff, roadcut_or_quarry, beach_or_river, unknown]
+
+schist:
+  prior: 4
+  hardness: [soft, medium, hard]
+  appearance: [layered_striped]
+  main_colour: [silver_metallic, grey, green, black]
+  shine: [pearly_silky, glassy]
+  heft: [average]
+  broken_edge: [splits_into_sheets, flat_shiny_faces]
+  holes: [none]
+  feel: [rough, smooth]
+
+gneiss:
+  prior: 4
+  hardness: [hard]
+  appearance: [layered_striped, speckled_grains]
+  main_colour: [many_colours, grey, pink, white_or_clear]
+  shine: [glassy, dull_earthy]
+  heft: [average]
+  broken_edge: [rough_blocky]
+  holes: [none]
+  feel: [rough]
+
+serpentinite:
+  prior: 2
+  hardness: [very_soft, soft, medium]
+  appearance: [one_solid_material, layered_striped]
+  main_colour: [green, black]
+  shine: [waxy_greasy, pearly_silky, dull_earthy]
+  heft: [average, heavy_for_size]
+  broken_edge: [rough_blocky, splits_into_sheets]
+  holes: [none]
+  feel: [soapy_slippery, smooth]
+
+soapstone:
+  prior: 1
+  hardness: [very_soft]
+  appearance: [one_solid_material]
+  main_colour: [grey, green, white_or_clear]
+  shine: [pearly_silky, dull_earthy]
+  heft: [average]
+  broken_edge: [rough_blocky]
+  holes: [none]
+  feel: [soapy_slippery]
+
+quartz:
+  prior: 8
+  hardness: [hard]
+  appearance: [one_solid_material, glassy_smooth]
+  main_colour: [white_or_clear, grey]
+  shine: [glassy]
+  heft: [average]
+  broken_edge: [curved_shell_shaped, flat_shiny_faces, rough_blocky]
+  holes: [none]
+  feel: [smooth, rough]
+  magnetic: ["no"]
+
+rose_quartz:
+  prior: 1.5
+  hardness: [hard]
+  appearance: [one_solid_material, glassy_smooth]
+  main_colour: [pink]
+  shine: [glassy]
+  heft: [average]
+  broken_edge: [curved_shell_shaped, rough_blocky]
+  holes: [none]
+  feel: [smooth]
+  magnetic: ["no"]
+
+amethyst:
+  prior: 1
+  hardness: [hard]
+  appearance: [one_solid_material, glassy_smooth]
+  main_colour: [purple]
+  shine: [glassy]
+  heft: [average]
+  broken_edge: [curved_shell_shaped, flat_shiny_faces]
+  holes: [none]
+  feel: [smooth]
+  magnetic: ["no"]
+
+feldspar:
+  prior: 4
+  hardness: [hard]
+  appearance: [one_solid_material]
+  main_colour: [pink, white_or_clear, grey]
+  shine: [glassy, pearly_silky]
+  heft: [average]
+  broken_edge: [flat_shiny_faces]
+  holes: [none]
+  feel: [smooth]
+  magnetic: ["no"]
+
+calcite:
+  prior: 3
+  hardness: [soft]
+  appearance: [one_solid_material]
+  main_colour: [white_or_clear, yellow_or_tan, grey]
+  shine: [glassy, pearly_silky]
+  heft: [average]
+  broken_edge: [flat_shiny_faces]
+  holes: [none]
+  feel: [smooth]
+  magnetic: ["no"]
+
+gypsum:
+  prior: 2
+  hardness: [very_soft]
+  appearance: [one_solid_material, layered_striped]
+  main_colour: [white_or_clear, grey, yellow_or_tan]
+  shine: [pearly_silky, glassy]
+  heft: [light_for_size, average]
+  broken_edge: [splits_into_sheets, flat_shiny_faces]
+  holes: [none]
+  feel: [smooth, soapy_slippery]
+  magnetic: ["no"]
+
+mica:
+  prior: 3
+  hardness: [very_soft, soft]
+  appearance: [layered_striped, one_solid_material]
+  main_colour: [silver_metallic, black, white_or_clear]
+  shine: [pearly_silky, metallic]
+  heft: [light_for_size, average]
+  broken_edge: [splits_into_sheets]
+  holes: [none]
+  feel: [smooth, soapy_slippery]
+  magnetic: ["no"]
+
+pyrite:
+  prior: 2
+  hardness: [hard]
+  appearance: [one_solid_material, crystals_in_finer_rock]
+  main_colour: [gold_metallic]
+  shine: [metallic]
+  heft: [heavy_for_size]
+  broken_edge: [flat_shiny_faces, rough_blocky]
+  holes: [none]
+  feel: [smooth, rough]
+  magnetic: ["no"]
+
+galena:
+  prior: 0.5
+  hardness: [very_soft, soft]
+  appearance: [one_solid_material]
+  main_colour: [silver_metallic]
+  shine: [metallic]
+  heft: [heavy_for_size]
+  broken_edge: [flat_shiny_faces]
+  holes: [none]
+  feel: [smooth]
+  magnetic: ["no"]
+
+magnetite:
+  prior: 1.5
+  hardness: [medium, hard]
+  appearance: [one_solid_material]
+  main_colour: [black, silver_metallic]
+  shine: [metallic, dull_earthy]
+  heft: [heavy_for_size]
+  broken_edge: [rough_blocky, flat_shiny_faces]
+  holes: [none]
+  feel: [rough, smooth]
+  magnetic: ["yes"]
+
+hematite:
+  prior: 2
+  hardness: [medium, hard]
+  appearance: [one_solid_material]
+  main_colour: [red_or_brown, silver_metallic, black]
+  shine: [metallic, dull_earthy]
+  heft: [heavy_for_size]
+  broken_edge: [rough_blocky, curved_shell_shaped]
+  holes: [none]
+  feel: [smooth, rough]
+  magnetic: ["no"]           # weakly magnetic at best; a compass won't move  # check
+
+garnet:
+  prior: 1
+  hardness: [hard]
+  appearance: [one_solid_material, crystals_in_finer_rock]
+  main_colour: [red_or_brown]
+  shine: [glassy]
+  heft: [heavy_for_size, average]
+  broken_edge: [rough_blocky, curved_shell_shaped]
+  holes: [none]
+  feel: [smooth, rough]
+  magnetic: ["no"]
+
+olivine:
+  prior: 1
+  hardness: [hard]
+  appearance: [one_solid_material, crystals_in_finer_rock]
+  main_colour: [green]
+  shine: [glassy]
+  heft: [average, heavy_for_size]
+  broken_edge: [rough_blocky, curved_shell_shaped]
+  holes: [none]
+  feel: [smooth]
+  magnetic: ["no"]
+
+agate_or_jasper:
+  prior: 3
+  hardness: [hard]
+  appearance: [layered_striped, one_solid_material]
+  main_colour: [many_colours, red_or_brown, white_or_clear, yellow_or_tan]
+  shine: [waxy_greasy, glassy]
+  heft: [average]
+  broken_edge: [curved_shell_shaped]
+  holes: [none]
+  feel: [smooth]
+  found_where: [beach_or_river, desert, roadcut_or_quarry, unknown]
+  magnetic: ["no"]
+
+fluorite:
+  prior: 0.8
+  hardness: [medium]
+  appearance: [one_solid_material]
+  main_colour: [purple, green, yellow_or_tan, white_or_clear]
+  shine: [glassy]
+  heft: [average, heavy_for_size]
+  broken_edge: [flat_shiny_faces]
+  holes: [none]
+  feel: [smooth]
+  magnetic: ["no"]
+
+malachite:
+  prior: 0.5
+  hardness: [soft, medium]
+  appearance: [layered_striped, one_solid_material]
+  main_colour: [green]
+  shine: [dull_earthy, pearly_silky, glassy]
+  heft: [heavy_for_size, average]
+  broken_edge: [rough_blocky]
+  holes: [none]
+  feel: [smooth, rough]
+  magnetic: ["no"]

@@ -1,0 +1,18 @@
+{
+  "name": "Rockhounds — Offline Field Rock & Mineral Identifier",
+  "short_name": "Rockhounds",
+  "description": "Zero-backend, offline-first probabilistic field guide for identifying rocks and minerals outdoors.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#2c5e4f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

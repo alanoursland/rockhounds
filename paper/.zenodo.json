@@ -1,0 +1,38 @@
+{
+  "title": "Compiled Finite-Domain Circuits for Offline Field Identification and Breadth-Induced Prior Distortion in Set-Based Character Matrices",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "description": "A technical report describing the offline compilation of a field rock and mineral character matrix into a smooth finite-domain deterministic decomposable negation normal form (d-DNNF) circuit using modenexus, analyzing combinatorial breadth-induced prior distortion in set-based character matrices, and documenting a zero-backend browser differential evaluator verified against Python to 1e-10.",
+  "creators": [
+    {
+      "name": "Oursland, Alan",
+      "affiliation": "Independent Researcher, USA",
+      "orcid": "0009-0006-4976-3801"
+    }
+  ],
+  "keywords": [
+    "knowledge compilation",
+    "d-DNNF",
+    "weighted model counting",
+    "probabilistic inference",
+    "field identification",
+    "multi-access keys",
+    "value of information",
+    "modenexus"
+  ],
+  "license": "MIT",
+  "language": "eng",
+  "version": "0.1.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/alanoursland/rockhounds",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/alanoursland/modenexus",
+      "relation": "cites",
+      "resource_type": "software"
+    }
+  ]
+}

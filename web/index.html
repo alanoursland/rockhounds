@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#2c5e4f" />
+  <meta name="description" content="Offline-first probabilistic field rock and mineral identifier powered by a compiled finite-domain d-DNNF circuit." />
+  <title>Rockhounds — Offline Field Rock &amp; Mineral Identifier</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="./icon.svg" alt="" class="brand-icon" width="32" height="32" />
+        <div>
+          <h1 class="brand-title">Rockhounds</h1>
+          <p class="brand-sub">Offline field rock &amp; mineral identifier</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="offline-pill" class="status-pill" title="Circuit loaded locally in browser">Offline Ready</span>
+        <button id="btn-demo" type="button" class="btn btn-secondary">Demo</button>
+        <button id="btn-reset" type="button" class="btn btn-ghost">Reset</button>
+        <button id="btn-theme" type="button" class="btn btn-icon" aria-label="Toggle dark mode" title="Toggle dark / sunlight mode">
+          <span id="theme-icon" aria-hidden="true">&#9790;</span>
+        </button>
+      </div>
+    </div>
+    <nav class="tabbar" role="tablist" aria-label="Primary views">
+      <button id="tab-identify" role="tab" aria-selected="true" aria-controls="view-identify" class="tab active" type="button">
+        Identify Specimen
+      </button>
+      <button id="tab-catalog" role="tab" aria-selected="false" aria-controls="view-catalog" class="tab" type="button">
+        Browse 38 Rocks &amp; Minerals
+      </button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div id="load-error" class="banner banner-error hidden" role="alert"></div>
+
+    <!-- IDENTIFY VIEW -->
+    <section id="view-identify" role="tabpanel" aria-labelledby="tab-identify">
+      <div id="demo-banner" class="banner banner-info hidden">
+        <div>
+          <strong>Demo Walkthrough: Pink Granite with a Wrong Lustre Guess</strong>
+          <p>
+            Answer 3 deliberately reports <em>"Like polished metal"</em> at <em>Guessing</em> confidence.
+            Granite is never metallic, so strict matching flags a contradiction, while soft evidence still recovers <strong>Granite</strong> on top.
+          </p>
+        </div>
+        <button id="btn-dismiss-demo" type="button" class="btn btn-ghost btn-sm">Dismiss</button>
+      </div>
+
+      <div id="contradiction-banner" class="banner banner-warn hidden" role="status">
+        <div class="banner-body">
+          <strong>No single rock in the 38-entry guide matches every observation strictly</strong>
+          <p id="contradiction-detail"></p>
+        </div>
+      </div>
+
+      <div class="workspace-grid">
+        <!-- LEFT COLUMN: Question & Trait Controls -->
+        <div class="col-questions">
+          <!-- Guided Best Next Question / Active Trait Card -->
+          <section id="question-card" class="card question-card" aria-live="polite">
+            <div class="card-head">
+              <div class="question-meta">
+                <span id="question-mode-label" class="eyebrow">Best Next Question</span>
+                <span id="question-effort-badge" class="badge"></span>
+                <span id="question-voi-badge" class="badge badge-muted"></span>
+              </div>
+              <button id="btn-back-guided" type="button" class="btn btn-ghost btn-sm hidden">Back to suggested</button>
+            </div>
+
+            <h2 id="question-prompt" class="question-prompt">Loading circuit…</h2>
+
+            <div class="confidence-bar" role="group" aria-label="Observation confidence">
+              <span class="confidence-label">How sure?</span>
+              <div id="confidence-pills" class="pill-group">
+                <button type="button" class="pill" data-conf="certain">Certain</button>
+                <button type="button" class="pill active" data-conf="sure">Pretty sure</button>
+                <button type="button" class="pill" data-conf="probably">Probably</button>
+                <button type="button" class="pill" data-conf="guessing">Guessing</button>
+              </div>
+              <p id="confidence-hint" class="confidence-hint"></p>
+            </div>
+
+            <div id="question-options" class="option-list"></div>
+
+            <div class="question-footer">
+              <button id="btn-skip" type="button" class="btn btn-ghost">Can't tell / Skip</button>
+              <button id="btn-clear-trait" type="button" class="btn btn-ghost hidden">Clear this trait</button>
+            </div>
+          </section>
+
+          <!-- Jump to Any Trait -->
+          <section class="card traits-card">
+            <div class="card-head">
+              <h3 class="card-title">Jump to Any Trait</h3>
+              <span id="traits-progress" class="muted-text">0 of 10 answered</span>
+            </div>
+            <p class="helper-text">
+              Spotted something obvious (like brassy gold or sponge-like bubbles)? Tap any trait directly, or tap an answered trait to edit it.
+            </p>
+            <div id="trait-pills" class="trait-grid"></div>
+          </section>
+
+          <!-- Recorded Observations -->
+          <section id="observations-card" class="card observations-card hidden">
+            <div class="card-head">
+              <h3 class="card-title">Your Observations</h3>
+              <span class="muted-text">Tap to edit or remove</span>
+            </div>
+            <ul id="observations-list" class="obs-list"></ul>
+          </section>
+        </div>
+
+        <!-- RIGHT COLUMN: Live Candidate Ranking & Explanations -->
+        <div class="col-results">
+          <section class="card results-card" aria-live="polite">
+            <div class="card-head">
+              <div>
+                <h2 class="card-title">Top Matches</h2>
+                <p id="results-subtitle" class="muted-text">Starting from field encounter priors</p>
+              </div>
+              <span id="latency-badge" class="badge badge-muted"></span>
+            </div>
+
+            <div id="candidates-list" class="candidates-list"></div>
+
+            <div id="show-more-wrap" class="show-more-wrap hidden">
+              <button id="btn-toggle-more" type="button" class="btn btn-ghost btn-sm">Show more candidates</button>
+            </div>
+          </section>
+
+          <!-- Why & How to Verify Panel -->
+          <section id="verify-card" class="card verify-card">
+            <div class="card-head">
+              <h3 id="verify-title" class="card-title">Why &amp; How to Verify</h3>
+            </div>
+            <div id="verify-content" class="verify-content"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATALOG VIEW -->
+    <section id="view-catalog" class="hidden" role="tabpanel" aria-labelledby="tab-catalog">
+      <div class="card catalog-header">
+        <div>
+          <h2 class="card-title">38 Rocks &amp; Minerals Reference</h2>
+          <p class="helper-text">
+            Starter demonstration matrix built from outdoor-observable traits (eyes, hands, fingernail, coin, steel key, glass, phone compass).
+            Entries flagged <em>Needs review</em> await geologist verification.
+          </p>
+        </div>
+        <div class="catalog-controls">
+          <input id="catalog-search" type="search" class="search-input" placeholder="Filter by rock name or trait…" aria-label="Filter rocks and minerals" />
+          <a class="btn btn-secondary" href="https://github.com/alanoursland/rockhounds/issues/new" target="_blank" rel="noopener noreferrer">
+            Suggest a trait correction / add a rock
+          </a>
+        </div>
+      </div>
+      <div id="catalog-grid" class="catalog-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Zero backend &middot; Zero tracking &middot; Compiled with <a href="https://github.com/alanoursland/modenexus" target="_blank" rel="noopener noreferrer">modenexus</a></span>
+      <a href="https://github.com/alanoursland/rockhounds/issues/new" target="_blank" rel="noopener noreferrer">Suggest a trait correction / add a rock</a>
+    </div>
+  </footer>
+
+  <script src="./circuit_eval.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
