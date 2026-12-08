@@ -258,6 +258,9 @@ def parse_mohs(text: str) -> Optional[List[str]]:
         return None
     lo, hi = min(nums), max(nums)
     # Boundaries: [1.0, 2.5, 3.5, 5.5, 10.0]
+    # Use a small tolerance (0.1) so exact boundary minerals like halite/gold (2.5)
+    # span both adjacent scratch bands (fingernail ~2.5).
+    tol = 0.1
     intervals = [
         ("very_soft", 0.0, 2.5),
         ("soft", 2.5, 3.5),
@@ -266,9 +269,8 @@ def parse_mohs(text: str) -> Optional[List[str]]:
     ]
     bands = []
     for name, a, b in intervals:
-        if hi >= a and lo <= b:
-            # Exclude exact boundary touch unless lo == hi
-            if lo < hi and (hi == a or lo == b):
+        if (hi + tol) >= a and (lo - tol) <= b:
+            if lo < hi and (hi <= a - tol or lo >= b + tol):
                 continue
             bands.append(name)
     return bands or None
@@ -585,6 +587,15 @@ def main() -> None:
             entry[k] = v
             parse_stats[k] += 1
 
+        # Give imported minerals realistic `appearance` sets so rocks do not get an
+        # unearned likelihood boost when the user answers `appearance`.
+        app = ["one_solid_material", "crystals_in_finer_rock"]
+        if shine and "glassy" in shine:
+            app.append("glassy_smooth")
+        if (edge and "splits_into_sheets" in edge) or (habit and "plates_sheets" in habit):
+            app.append("layered_striped")
+        entry["appearance"] = app
+
         # Minerals typically lack volcanic bubbles
         entry["holes"] = ["none"]
         if key in ("magnetite", "pyrrhotite"):
@@ -593,6 +604,89 @@ def main() -> None:
             entry["magnetic"] = ["no"]
 
         expanded_taxa[key] = entry
+
+    # Hand-curated fallbacks for high-profile minerals whose Wikipedia pages use
+    # {{Infobox element}} or {{Infobox mineral group}} instead of {{Infobox mineral}}.
+    FALLBACK_MINERALS = {
+        "native_gold": {
+            "prior": 0.6,
+            "hardness": ["very_soft", "soft"],
+            "appearance": ["one_solid_material", "crystals_in_finer_rock"],
+            "main_colour": ["gold_metallic"],
+            "shine": ["metallic"],
+            "heft": ["heavy_for_size"],
+            "broken_edge": ["rough_blocky"],
+            "holes": ["none"],
+            "transparency": ["opaque"],
+            "crystal_shape": ["massive_granular", "cubic_blocky"],
+            "tenacity": ["malleable_ductile"],
+            "streak": ["yellow"],
+            "magnetic": ["no"],
+        },
+        "native_silver": {
+            "prior": 0.5,
+            "hardness": ["very_soft", "soft"],
+            "appearance": ["one_solid_material", "crystals_in_finer_rock"],
+            "main_colour": ["silver_metallic", "grey"],
+            "shine": ["metallic"],
+            "heft": ["heavy_for_size"],
+            "broken_edge": ["rough_blocky"],
+            "holes": ["none"],
+            "transparency": ["opaque"],
+            "crystal_shape": ["massive_granular", "needles_fibrous", "cubic_blocky"],
+            "tenacity": ["malleable_ductile"],
+            "streak": ["white_or_clear", "black_or_grey"],
+            "magnetic": ["no"],
+        },
+        "biotite": {
+            "prior": 3.5,
+            "hardness": ["very_soft", "soft"],
+            "appearance": ["layered_striped", "one_solid_material", "crystals_in_finer_rock"],
+            "main_colour": ["black", "red_or_brown", "green"],
+            "shine": ["pearly_silky", "glassy"],
+            "heft": ["average"],
+            "broken_edge": ["splits_into_sheets"],
+            "holes": ["none"],
+            "transparency": ["translucent", "opaque"],
+            "crystal_shape": ["plates_sheets"],
+            "tenacity": ["elastic_flexible"],
+            "streak": ["white_or_clear"],
+            "magnetic": ["no"],
+        },
+        "chlorite": {
+            "prior": 2.5,
+            "hardness": ["very_soft", "soft"],
+            "appearance": ["layered_striped", "one_solid_material"],
+            "main_colour": ["green", "black"],
+            "shine": ["pearly_silky", "dull_earthy", "glassy"],
+            "heft": ["average"],
+            "broken_edge": ["splits_into_sheets"],
+            "holes": ["none"],
+            "transparency": ["translucent", "opaque"],
+            "crystal_shape": ["plates_sheets", "massive_granular"],
+            "tenacity": ["elastic_flexible"],
+            "streak": ["white_or_clear", "green_or_blue"],
+            "magnetic": ["no"],
+        },
+        "aragonite": {
+            "prior": 2.0,
+            "hardness": ["soft", "medium"],
+            "appearance": ["one_solid_material", "crystals_in_finer_rock", "glassy_smooth"],
+            "main_colour": ["white_or_clear", "yellow_or_tan", "grey", "red_or_brown", "blue"],
+            "shine": ["glassy", "waxy_greasy"],
+            "heft": ["average"],
+            "broken_edge": ["curved_shell_shaped", "flat_shiny_faces"],
+            "holes": ["none"],
+            "transparency": ["transparent", "translucent"],
+            "crystal_shape": ["prismatic_points", "needles_fibrous", "rounded_botryoidal"],
+            "tenacity": ["brittle"],
+            "streak": ["white_or_clear"],
+            "magnetic": ["no"],
+        },
+    }
+    for fkey, fspec in FALLBACK_MINERALS.items():
+        if fkey not in expanded_taxa:
+            expanded_taxa[fkey] = fspec
 
     print(f"\nExpanded catalog: {len(expanded_taxa)} taxa ({len(rock_keys)} rocks + {len(expanded_taxa) - len(rock_keys)} Wikipedia minerals)")
     print(f"Skipped: {len(skipped)}")

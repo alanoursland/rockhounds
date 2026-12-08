@@ -17,16 +17,14 @@
         <img src="./icon.svg" alt="" class="brand-icon" width="32" height="32" />
         <div>
           <h1 class="brand-title">Rockhounds</h1>
-          <p class="brand-sub">Offline field rock &amp; mineral identifier</p>
+          <p class="brand-sub">Rock and mineral identification key</p>
         </div>
       </div>
       <div class="topbar-actions">
         <div class="pack-switch" role="group" aria-label="Catalog size">
-          <button id="pack-expanded" type="button" class="pack-btn active" data-pack="expanded">143 Taxa</button>
+          <button id="pack-expanded" type="button" class="pack-btn active" data-pack="expanded">148 Taxa</button>
           <button id="pack-starter" type="button" class="pack-btn" data-pack="starter">38 Starter</button>
         </div>
-        <span id="offline-pill" class="status-pill" title="Circuit loaded locally in browser">Offline Ready</span>
-        <button id="btn-demo" type="button" class="btn btn-secondary">Demo</button>
         <button id="btn-reset" type="button" class="btn btn-ghost">Reset</button>
         <button id="btn-theme" type="button" class="btn btn-icon" aria-label="Toggle dark mode" title="Toggle dark / sunlight mode">
           <span id="theme-icon" aria-hidden="true">&#9790;</span>
@@ -38,7 +36,7 @@
         Identify Specimen
       </button>
       <button id="tab-catalog" role="tab" aria-selected="false" aria-controls="view-catalog" class="tab" type="button">
-        Browse 143 Rocks &amp; Minerals
+        Browse 148 Rocks &amp; Minerals
       </button>
     </nav>
   </header>
@@ -48,17 +46,6 @@
 
     <!-- IDENTIFY VIEW -->
     <section id="view-identify" role="tabpanel" aria-labelledby="tab-identify">
-      <div id="demo-banner" class="banner banner-info hidden">
-        <div>
-          <strong>Demo Walkthrough: Pink Granite with a Wrong Lustre Guess</strong>
-          <p>
-            Answer 3 deliberately reports <em>"Like polished metal"</em> at <em>Guessing</em> confidence.
-            Granite is never metallic, so strict matching flags a contradiction, while soft evidence still recovers <strong>Granite</strong> on top.
-          </p>
-        </div>
-        <button id="btn-dismiss-demo" type="button" class="btn btn-ghost btn-sm">Dismiss</button>
-      </div>
-
       <div id="contradiction-banner" class="banner banner-warn hidden" role="status">
         <div class="banner-body">
           <strong id="contradiction-title">No single rock in the guide matches every observation strictly</strong>
@@ -156,7 +143,7 @@
     <section id="view-catalog" class="hidden" role="tabpanel" aria-labelledby="tab-catalog">
       <div class="card catalog-header">
         <div>
-          <h2 id="catalog-heading" class="card-title">143 Rocks &amp; Minerals Reference</h2>
+          <h2 id="catalog-heading" class="card-title">148 Rocks &amp; Minerals Reference</h2>
           <p id="catalog-desc" class="helper-text">
             Expanded field catalog combining rock traits with English Wikipedia mineral descriptions (CC BY-SA 4.0) and Macrostrat geologic frequencies (CC-BY 4.0).
           </p>
@@ -174,7 +161,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>Zero backend &middot; Zero tracking &middot; Compiled with <a href="https://github.com/alanoursland/modenexus" target="_blank" rel="noopener noreferrer">modenexus</a> &middot; Mineral data: Wikipedia (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>) &middot; Rock priors: <a href="https://macrostrat.org/" target="_blank" rel="noopener noreferrer">Macrostrat</a> (CC-BY 4.0)</span>
+      <span>Compiled with <a href="https://github.com/alanoursland/modenexus" target="_blank" rel="noopener noreferrer">modenexus</a> &middot; Mineral data: Wikipedia (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>) &middot; Rock priors: <a href="https://macrostrat.org/" target="_blank" rel="noopener noreferrer">Macrostrat</a> (CC-BY 4.0)</span>
       <a href="https://github.com/alanoursland/rockhounds/issues/new" target="_blank" rel="noopener noreferrer">Suggest a trait correction / add a rock</a>
     </div>
   </footer>

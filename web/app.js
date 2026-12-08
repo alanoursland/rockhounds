@@ -41,13 +41,6 @@
     guessing: "55% weight on your choice, 45% spread over other options.",
   };
 
-  const DEMO_STEPS = [
-    ["appearance", "Speckled -- you can see separate grains of different colours", "sure"],
-    ["main_colour", "Pink", "sure"],
-    ["shine", "Like polished metal", "guessing"],
-    ["hardness", "Nothing marks it, and it scratches glass", "certain"],
-  ];
-
   let session = null;
   let uiData = null;
   let currentPack = "expanded";
@@ -597,24 +590,7 @@
       activeTrait = null;
       inspectedRock = null;
       showAllCandidates = false;
-      el("demo-banner").classList.add("hidden");
       renderAll();
-    });
-
-    el("btn-demo").addEventListener("click", () => {
-      session.reset();
-      for (const [q, label, conf] of DEMO_STEPS) {
-        session.answer(q, label, conf);
-      }
-      activeTrait = null;
-      inspectedRock = null;
-      el("demo-banner").classList.remove("hidden");
-      el("tab-identify").click();
-      renderAll();
-    });
-
-    el("btn-dismiss-demo").addEventListener("click", () => {
-      el("demo-banner").classList.add("hidden");
     });
 
     el("btn-toggle-more").addEventListener("click", () => {
@@ -659,7 +635,6 @@
       activeTrait = null;
       inspectedRock = null;
       showAllCandidates = false;
-      el("demo-banner").classList.add("hidden");
       el("load-error").classList.add("hidden");
 
       const n = uiData.taxa.length;
