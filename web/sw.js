@@ -1,4 +1,4 @@
-const CACHE_NAME = "rockhounds-v1";
+const CACHE_NAME = "rockhounds-v2";
 const ASSETS = [
   "./",
   "./index.html",
@@ -9,6 +9,8 @@ const ASSETS = [
   "./icon.svg",
   "./dist/rocks.circuit.json",
   "./dist/rocks.ui.json",
+  "./dist_expanded/rocks.circuit.json",
+  "./dist_expanded/rocks.ui.json",
 ];
 
 self.addEventListener("install", (event) => {

@@ -15,6 +15,23 @@
     found_where: "Found where",
     hardness: "Scratch hardness",
     magnetic: "Compass / magnetic",
+    transparency: "Transparency",
+    crystal_shape: "Crystal shape",
+    tenacity: "Tenacity",
+    streak: "Streak (tile)",
+  };
+
+  const PACKS = {
+    expanded: {
+      circuitUrl: "./dist_expanded/rocks.circuit.json",
+      uiUrl: "./dist_expanded/rocks.ui.json",
+      desc: "Expanded field catalog combining rock traits with English Wikipedia mineral descriptions (CC BY-SA 4.0) and Macrostrat geologic frequencies (CC-BY 4.0).",
+    },
+    starter: {
+      circuitUrl: "./dist/rocks.circuit.json",
+      uiUrl: "./dist/rocks.ui.json",
+      desc: "Starter 38-entry demonstration matrix built from outdoor-observable traits (eyes, hands, fingernail, coin, steel key, glass, phone compass). Entries flagged Needs review await geologist verification.",
+    },
   };
 
   const CONF_HINTS = {
@@ -33,6 +50,8 @@
 
   let session = null;
   let uiData = null;
+  let currentPack = "expanded";
+  const packCache = Object.create(null);
   let activeTrait = null;      // null => guided best next question
   let selectedConf = "sure";
   let inspectedRock = null;    // null => top candidate
@@ -50,7 +69,8 @@
 
   function effortBadge(cost) {
     if (cost <= 1) return { text: "Quick look", cls: "badge" };
-    if (cost <= 2) return { text: "Pocket scratch test", cls: "badge badge-warn" };
+    if (cost <= 2) return { text: "Pocket scratch / feel test", cls: "badge badge-warn" };
+    if (cost <= 3) return { text: "Unglazed tile streak test", cls: "badge badge-warn" };
     return { text: "Magnet / compass test", cls: "badge badge-warn" };
   }
 
@@ -162,12 +182,14 @@
       banner.classList.add("hidden");
       return;
     }
+    el("contradiction-title").textContent =
+      "No single entry in the " + uiData.taxa.length + "-taxon guide matches every observation strictly";
     const hedged = session.answers
       .filter((a) => a.value !== null && a.confidence !== "certain")
       .map((a) => prettyTrait(a.question) + " (" + a.confidence + ")");
     const hint = hedged.length
-      ? "Double-check your hedged answers (" + hedged.join(", ") + "), or your specimen may be outside this starter 38-rock list."
-      : "Double-check your observations, or your specimen may be outside this starter 38-rock list.";
+      ? "Double-check your hedged answers (" + hedged.join(", ") + "), or your specimen may be outside this " + uiData.taxa.length + "-entry catalog."
+      : "Double-check your observations, or your specimen may be outside this " + uiData.taxa.length + "-entry catalog.";
     el("contradiction-detail").textContent =
       "The ranking below still shows the closest matches under soft confidence weights. " + hint;
     banner.classList.remove("hidden");
@@ -545,7 +567,8 @@
       }
 
       inner += '<table class="profile-table"><tbody>';
-      for (const t of ["hardness", "appearance", "main_colour", "shine", "broken_edge", "heft", "feel", "holes", "magnetic"]) {
+      for (const t of session.questionOrder) {
+        if (t === "found_where") continue;
         const labs = allowedLabelsFor(name, t);
         if (!labs) continue;
         inner += "<tr><th>" + escapeHtml(prettyTrait(t)) + "</th><td>" + escapeHtml(labs.join(" · ")) + "</td></tr>";
@@ -602,6 +625,55 @@
     el("catalog-search").addEventListener("input", (ev) => {
       renderCatalog(ev.target.value);
     });
+
+    el("pack-expanded").addEventListener("click", () => loadPack("expanded"));
+    el("pack-starter").addEventListener("click", () => loadPack("starter"));
+  }
+
+  async function loadPack(packName) {
+    if (!PACKS[packName]) packName = "expanded";
+    currentPack = packName;
+    localStorage.setItem("rockhounds-pack", packName);
+
+    el("pack-expanded").classList.toggle("active", packName === "expanded");
+    el("pack-starter").classList.toggle("active", packName === "starter");
+
+    try {
+      let cached = packCache[packName];
+      if (!cached) {
+        const cfg = PACKS[packName];
+        const [circuitResp, uiResp] = await Promise.all([
+          fetch(cfg.circuitUrl),
+          fetch(cfg.uiUrl),
+        ]);
+        if (!circuitResp.ok || !uiResp.ok) {
+          throw new Error("Could not load compiled circuit assets for " + packName);
+        }
+        const [circuitJson, uiJson] = await Promise.all([circuitResp.json(), uiResp.json()]);
+        cached = { circuit: new CompiledCircuit(circuitJson), ui: uiJson };
+        packCache[packName] = cached;
+      }
+
+      uiData = cached.ui;
+      session = new Session(cached.circuit, cached.ui);
+      activeTrait = null;
+      inspectedRock = null;
+      showAllCandidates = false;
+      el("demo-banner").classList.add("hidden");
+      el("load-error").classList.add("hidden");
+
+      const n = uiData.taxa.length;
+      el("tab-catalog").textContent = "Browse " + n + " Rocks & Minerals";
+      el("catalog-heading").textContent = n + " Rocks & Minerals Reference";
+      el("catalog-desc").textContent = PACKS[packName].desc;
+
+      renderAll();
+      renderCatalog(el("catalog-search").value);
+    } catch (err) {
+      const box = el("load-error");
+      box.textContent = "Failed to load offline circuit: " + err.message;
+      box.classList.remove("hidden");
+    }
   }
 
   async function boot() {
@@ -613,24 +685,8 @@
       navigator.serviceWorker.register("./sw.js").catch(() => {});
     }
 
-    try {
-      const [circuitResp, uiResp] = await Promise.all([
-        fetch("./dist/rocks.circuit.json"),
-        fetch("./dist/rocks.ui.json"),
-      ]);
-      if (!circuitResp.ok || !uiResp.ok) {
-        throw new Error("Could not load compiled circuit assets from ./dist/");
-      }
-      const [circuitJson, uiJson] = await Promise.all([circuitResp.json(), uiResp.json()]);
-      uiData = uiJson;
-      session = new Session(new CompiledCircuit(circuitJson), uiJson);
-      renderAll();
-      renderCatalog("");
-    } catch (err) {
-      const box = el("load-error");
-      box.textContent = "Failed to load offline circuit: " + err.message;
-      box.classList.remove("hidden");
-    }
+    const savedPack = localStorage.getItem("rockhounds-pack");
+    await loadPack(savedPack === "starter" ? "starter" : "expanded");
   }
 
   if (document.readyState === "loading") {

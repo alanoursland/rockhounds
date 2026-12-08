@@ -33,8 +33,10 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install "modenexus>=0.3.0" "pyyaml>=6.0" "pytest>=7.0"
 
-      - name: Compile character matrix to d-DNNF assets
-        run: python -m rockhounds.build --out web/dist
+      - name: Compile character matrices to d-DNNF assets
+        run: |
+          python -m rockhounds.build --data data --out web/dist
+          python -m rockhounds.build --data data/expanded --out web/dist_expanded
 
       - name: Run Python and Node.js parity test suite
         run: python -m pytest -q

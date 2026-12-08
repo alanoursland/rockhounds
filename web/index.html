@@ -21,6 +21,10 @@
         </div>
       </div>
       <div class="topbar-actions">
+        <div class="pack-switch" role="group" aria-label="Catalog size">
+          <button id="pack-expanded" type="button" class="pack-btn active" data-pack="expanded">143 Taxa</button>
+          <button id="pack-starter" type="button" class="pack-btn" data-pack="starter">38 Starter</button>
+        </div>
         <span id="offline-pill" class="status-pill" title="Circuit loaded locally in browser">Offline Ready</span>
         <button id="btn-demo" type="button" class="btn btn-secondary">Demo</button>
         <button id="btn-reset" type="button" class="btn btn-ghost">Reset</button>
@@ -34,7 +38,7 @@
         Identify Specimen
       </button>
       <button id="tab-catalog" role="tab" aria-selected="false" aria-controls="view-catalog" class="tab" type="button">
-        Browse 38 Rocks &amp; Minerals
+        Browse 143 Rocks &amp; Minerals
       </button>
     </nav>
   </header>
@@ -57,7 +61,7 @@
 
       <div id="contradiction-banner" class="banner banner-warn hidden" role="status">
         <div class="banner-body">
-          <strong>No single rock in the 38-entry guide matches every observation strictly</strong>
+          <strong id="contradiction-title">No single rock in the guide matches every observation strictly</strong>
           <p id="contradiction-detail"></p>
         </div>
       </div>
@@ -152,10 +156,9 @@
     <section id="view-catalog" class="hidden" role="tabpanel" aria-labelledby="tab-catalog">
       <div class="card catalog-header">
         <div>
-          <h2 class="card-title">38 Rocks &amp; Minerals Reference</h2>
-          <p class="helper-text">
-            Starter demonstration matrix built from outdoor-observable traits (eyes, hands, fingernail, coin, steel key, glass, phone compass).
-            Entries flagged <em>Needs review</em> await geologist verification.
+          <h2 id="catalog-heading" class="card-title">143 Rocks &amp; Minerals Reference</h2>
+          <p id="catalog-desc" class="helper-text">
+            Expanded field catalog combining rock traits with English Wikipedia mineral descriptions (CC BY-SA 4.0) and Macrostrat geologic frequencies (CC-BY 4.0).
           </p>
         </div>
         <div class="catalog-controls">
@@ -171,7 +174,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>Zero backend &middot; Zero tracking &middot; Compiled with <a href="https://github.com/alanoursland/modenexus" target="_blank" rel="noopener noreferrer">modenexus</a></span>
+      <span>Zero backend &middot; Zero tracking &middot; Compiled with <a href="https://github.com/alanoursland/modenexus" target="_blank" rel="noopener noreferrer">modenexus</a> &middot; Mineral data: Wikipedia (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>) &middot; Rock priors: <a href="https://macrostrat.org/" target="_blank" rel="noopener noreferrer">Macrostrat</a> (CC-BY 4.0)</span>
       <a href="https://github.com/alanoursland/rockhounds/issues/new" target="_blank" rel="noopener noreferrer">Suggest a trait correction / add a rock</a>
     </div>
   </footer>

@@ -1,0 +1,4241 @@
+granite:
+  prior: 7.54
+  hardness:
+  - hard
+  appearance:
+  - speckled_grains
+  - crystals_in_finer_rock
+  main_colour:
+  - white_or_clear
+  - grey
+  - pink
+  - many_colours
+  shine:
+  - glassy
+  - dull_earthy
+  heft:
+  - average
+  broken_edge:
+  - rough_blocky
+  - flat_shiny_faces
+  holes:
+  - none
+  feel:
+  - rough
+  found_where:
+  - mountain_or_cliff
+  - roadcut_or_quarry
+  - beach_or_river
+  - field_or_soil
+  - desert
+  - unknown
+  magnetic:
+  - 'no'
+  transparency:
+  - opaque
+basalt:
+  prior: 8.31
+  hardness:
+  - medium
+  - hard
+  appearance:
+  - one_solid_material
+  - crystals_in_finer_rock
+  main_colour:
+  - black
+  - grey
+  shine:
+  - dull_earthy
+  heft:
+  - average
+  - heavy_for_size
+  broken_edge:
+  - rough_blocky
+  holes:
+  - none
+  - small_holes
+  feel:
+  - rough
+  - smooth
+  found_where:
+  - volcanic_area
+  - mountain_or_cliff
+  - roadcut_or_quarry
+  - beach_or_river
+  - field_or_soil
+  - unknown
+  magnetic:
+  - 'yes'
+  - 'no'
+  transparency:
+  - opaque
+gabbro:
+  prior: 6.04
+  hardness:
+  - hard
+  appearance:
+  - speckled_grains
+  main_colour:
+  - black
+  - grey
+  shine:
+  - glassy
+  - dull_earthy
+  heft:
+  - average
+  - heavy_for_size
+  broken_edge:
+  - rough_blocky
+  - flat_shiny_faces
+  holes:
+  - none
+  feel:
+  - rough
+  magnetic:
+  - 'yes'
+  - 'no'
+  transparency:
+  - opaque
+rhyolite:
+  prior: 6.67
+  hardness:
+  - hard
+  appearance:
+  - one_solid_material
+  - crystals_in_finer_rock
+  main_colour:
+  - pink
+  - grey
+  - white_or_clear
+  - red_or_brown
+  shine:
+  - dull_earthy
+  heft:
+  - average
+  broken_edge:
+  - rough_blocky
+  holes:
+  - none
+  - small_holes
+  feel:
+  - rough
+  found_where:
+  - volcanic_area
+  - mountain_or_cliff
+  - roadcut_or_quarry
+  - desert
+  - unknown
+  transparency:
+  - opaque
+andesite:
+  prior: 6.51
+  hardness:
+  - medium
+  - hard
+  appearance:
+  - one_solid_material
+  - crystals_in_finer_rock
+  main_colour:
+  - grey
+  - red_or_brown
+  shine:
+  - dull_earthy
+  heft:
+  - average
+  broken_edge:
+  - rough_blocky
+  holes:
+  - none
+  - small_holes
+  feel:
+  - rough
+  transparency:
+  - opaque
+obsidian:
+  prior: 2
+  hardness:
+  - medium
+  - hard
+  appearance:
+  - glassy_smooth
+  - one_solid_material
+  main_colour:
+  - black
+  shine:
+  - glassy
+  heft:
+  - average
+  broken_edge:
+  - curved_shell_shaped
+  holes:
+  - none
+  feel:
+  - smooth
+  found_where:
+  - volcanic_area
+  - mountain_or_cliff
+  - desert
+  - unknown
+  magnetic:
+  - 'no'
+  transparency:
+  - translucent
+  - opaque
+pumice:
+  prior: 5.78
+  hardness:
+  - very_soft
+  - soft
+  - medium
+  appearance:
+  - one_solid_material
+  main_colour:
+  - white_or_clear
+  - grey
+  - yellow_or_tan
+  shine:
+  - dull_earthy
+  heft:
+  - light_for_size
+  broken_edge:
+  - crumbles_to_grains
+  - rough_blocky
+  holes:
+  - very_bubbly
+  feel:
+  - rough
+  - gritty
+  found_where:
+  - volcanic_area
+  - beach_or_river
+  - desert
+  - unknown
+  transparency:
+  - opaque
+scoria:
+  prior: 1.85
+  hardness:
+  - medium
+  - hard
+  appearance:
+  - one_solid_material
+  main_colour:
+  - red_or_brown
+  - black
+  shine:
+  - dull_earthy
+  heft:
+  - light_for_size
+  - average
+  broken_edge:
+  - rough_blocky
+  holes:
+  - very_bubbly
+  - small_holes
+  feel:
+  - rough
+  found_where:
+  - volcanic_area
+  - roadcut_or_quarry
+  - unknown
+  transparency:
+  - opaque
+sandstone:
+  prior: 10.95
+  hardness:
+  - soft
+  - medium
+  - hard
+  appearance:
+  - sandy_grains
+  - layered_striped
+  main_colour:
+  - yellow_or_tan
+  - red_or_brown
+  - white_or_clear
+  - grey
+  shine:
+  - dull_earthy
+  heft:
+  - average
+  - light_for_size
+  broken_edge:
+  - crumbles_to_grains
+  - rough_blocky
+  holes:
+  - none
+  - small_holes
+  feel:
+  - gritty
+  - rough
+  found_where:
+  - mountain_or_cliff
+  - roadcut_or_quarry
+  - desert
+  - beach_or_river
+  - field_or_soil
+  - unknown
+  transparency:
+  - opaque
+shale:
+  prior: 10.73
+  hardness:
+  - very_soft
+  - soft
+  appearance:
+  - layered_striped
+  - one_solid_material
+  main_colour:
+  - grey
+  - black
+  - red_or_brown
+  shine:
+  - dull_earthy
+  heft:
+  - average
+  broken_edge:
+  - splits_into_sheets
+  - crumbles_to_grains
+  holes:
+  - none
+  feel:
+  - smooth
+  - rough
+  found_where:
+  - roadcut_or_quarry
+  - mountain_or_cliff
+  - beach_or_river
+  - field_or_soil
+  - unknown
+  transparency:
+  - opaque
+limestone:
+  prior: 10.57
+  hardness:
+  - soft
+  appearance:
+  - one_solid_material
+  - layered_striped
+  main_colour:
+  - grey
+  - white_or_clear
+  - yellow_or_tan
+  shine:
+  - dull_earthy
+  heft:
+  - average
+  broken_edge:
+  - rough_blocky
+  - crumbles_to_grains
+  holes:
+  - none
+  - small_holes
+  feel:
+  - rough
+  - smooth
+  found_where:
+  - mountain_or_cliff
+  - roadcut_or_quarry
+  - beach_or_river
+  - field_or_soil
+  - unknown
+  transparency:
+  - opaque
+conglomerate:
+  prior: 9.5
+  hardness:
+  - soft
+  - medium
+  - hard
+  appearance:
+  - pebbles_in_matrix
+  main_colour:
+  - many_colours
+  - yellow_or_tan
+  - red_or_brown
+  - grey
+  shine:
+  - dull_earthy
+  heft:
+  - average
+  broken_edge:
+  - rough_blocky
+  - crumbles_to_grains
+  feel:
+  - rough
+  - gritty
+  found_where:
+  - beach_or_river
+  - roadcut_or_quarry
+  - mountain_or_cliff
+  - unknown
+  transparency:
+  - opaque
+breccia:
+  prior: 7.87
+  hardness:
+  - soft
+  - medium
+  - hard
+  appearance:
+  - pebbles_in_matrix
+  main_colour:
+  - many_colours
+  - red_or_brown
+  - grey
+  shine:
+  - dull_earthy
+  heft:
+  - average
+  broken_edge:
+  - rough_blocky
+  feel:
+  - rough
+  transparency:
+  - opaque
+chert:
+  prior: 8.9
+  hardness:
+  - hard
+  appearance:
+  - one_solid_material
+  main_colour:
+  - grey
+  - black
+  - white_or_clear
+  - yellow_or_tan
+  - red_or_brown
+  shine:
+  - waxy_greasy
+  - dull_earthy
+  - glassy
+  heft:
+  - average
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  holes:
+  - none
+  feel:
+  - smooth
+  magnetic:
+  - 'no'
+  transparency:
+  - translucent
+  - opaque
+coal:
+  prior: 7.49
+  hardness:
+  - very_soft
+  - soft
+  appearance:
+  - one_solid_material
+  - layered_striped
+  main_colour:
+  - black
+  shine:
+  - dull_earthy
+  - glassy
+  heft:
+  - light_for_size
+  broken_edge:
+  - rough_blocky
+  - crumbles_to_grains
+  - curved_shell_shaped
+  holes:
+  - none
+  feel:
+  - smooth
+  - rough
+  found_where:
+  - roadcut_or_quarry
+  - beach_or_river
+  - field_or_soil
+  - unknown
+  magnetic:
+  - 'no'
+  transparency:
+  - opaque
+quartzite:
+  prior: 8.1
+  hardness:
+  - hard
+  appearance:
+  - one_solid_material
+  - sandy_grains
+  main_colour:
+  - white_or_clear
+  - grey
+  - pink
+  - red_or_brown
+  shine:
+  - glassy
+  - dull_earthy
+  heft:
+  - average
+  broken_edge:
+  - rough_blocky
+  - curved_shell_shaped
+  holes:
+  - none
+  feel:
+  - rough
+  - smooth
+  magnetic:
+  - 'no'
+  transparency:
+  - opaque
+marble:
+  prior: 6.03
+  hardness:
+  - soft
+  appearance:
+  - one_solid_material
+  - layered_striped
+  main_colour:
+  - white_or_clear
+  - grey
+  - pink
+  shine:
+  - glassy
+  - dull_earthy
+  heft:
+  - average
+  broken_edge:
+  - rough_blocky
+  - flat_shiny_faces
+  holes:
+  - none
+  feel:
+  - smooth
+  - rough
+  magnetic:
+  - 'no'
+  transparency:
+  - opaque
+slate:
+  prior: 7.14
+  hardness:
+  - soft
+  - medium
+  appearance:
+  - layered_striped
+  - one_solid_material
+  main_colour:
+  - grey
+  - black
+  - green
+  - red_or_brown
+  shine:
+  - dull_earthy
+  - pearly_silky
+  heft:
+  - average
+  broken_edge:
+  - splits_into_sheets
+  holes:
+  - none
+  feel:
+  - smooth
+  found_where:
+  - mountain_or_cliff
+  - roadcut_or_quarry
+  - beach_or_river
+  - unknown
+  transparency:
+  - opaque
+schist:
+  prior: 7.28
+  hardness:
+  - soft
+  - medium
+  - hard
+  appearance:
+  - layered_striped
+  main_colour:
+  - silver_metallic
+  - grey
+  - green
+  - black
+  shine:
+  - pearly_silky
+  - glassy
+  heft:
+  - average
+  broken_edge:
+  - splits_into_sheets
+  - flat_shiny_faces
+  holes:
+  - none
+  feel:
+  - rough
+  - smooth
+  transparency:
+  - opaque
+gneiss:
+  prior: 7.37
+  hardness:
+  - hard
+  appearance:
+  - layered_striped
+  - speckled_grains
+  main_colour:
+  - many_colours
+  - grey
+  - pink
+  - white_or_clear
+  shine:
+  - glassy
+  - dull_earthy
+  heft:
+  - average
+  broken_edge:
+  - rough_blocky
+  holes:
+  - none
+  feel:
+  - rough
+  transparency:
+  - opaque
+serpentinite:
+  prior: 4.8
+  hardness:
+  - very_soft
+  - soft
+  - medium
+  appearance:
+  - one_solid_material
+  - layered_striped
+  main_colour:
+  - green
+  - black
+  shine:
+  - waxy_greasy
+  - pearly_silky
+  - dull_earthy
+  heft:
+  - average
+  - heavy_for_size
+  broken_edge:
+  - rough_blocky
+  - splits_into_sheets
+  holes:
+  - none
+  feel:
+  - soapy_slippery
+  - smooth
+  transparency:
+  - opaque
+soapstone:
+  prior: 1
+  hardness:
+  - very_soft
+  appearance:
+  - one_solid_material
+  main_colour:
+  - grey
+  - green
+  - white_or_clear
+  shine:
+  - pearly_silky
+  - dull_earthy
+  heft:
+  - average
+  broken_edge:
+  - rough_blocky
+  holes:
+  - none
+  feel:
+  - soapy_slippery
+  transparency:
+  - opaque
+agate_or_jasper:
+  prior: 3
+  hardness:
+  - hard
+  appearance:
+  - layered_striped
+  - one_solid_material
+  main_colour:
+  - many_colours
+  - red_or_brown
+  - white_or_clear
+  - yellow_or_tan
+  shine:
+  - waxy_greasy
+  - glassy
+  heft:
+  - average
+  broken_edge:
+  - curved_shell_shaped
+  holes:
+  - none
+  feel:
+  - smooth
+  found_where:
+  - beach_or_river
+  - desert
+  - roadcut_or_quarry
+  - unknown
+  magnetic:
+  - 'no'
+  transparency:
+  - translucent
+  - opaque
+quartz:
+  prior: 8.0
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  - pink
+  - purple
+  shine:
+  - glassy
+  - dull_earthy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+orthoclase:
+  prior: 4.5
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - yellow_or_tan
+  - pink
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+plagioclase:
+  prior: 4.5
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  shine:
+  - glassy
+  transparency:
+  - transparent
+  - translucent
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+microcline:
+  prior: 3.0
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - yellow_or_tan
+  - green
+  - pink
+  shine:
+  - glassy
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+albite:
+  prior: 3.0
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+muscovite:
+  prior: 3.5
+  hardness:
+  - very_soft
+  - soft
+  - medium
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - plates_sheets
+  - massive_granular
+  tenacity:
+  - elastic_flexible
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+hornblende:
+  prior: 3.5
+  hardness:
+  - medium
+  - hard
+  heft:
+  - average
+  main_colour:
+  - black
+  - red_or_brown
+  - green
+  shine:
+  - glassy
+  - dull_earthy
+  broken_edge:
+  - rough_blocky
+  crystal_shape:
+  - prismatic_points
+  - massive_granular
+  streak:
+  - white_or_clear
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'no'
+augite:
+  prior: 3.0
+  hardness:
+  - hard
+  heft:
+  - average
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - black
+  - red_or_brown
+  - purple
+  shine:
+  - glassy
+  - dull_earthy
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - prismatic_points
+  - needles_fibrous
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+olivine:
+  prior: 2.0
+  hardness:
+  - hard
+  main_colour:
+  - yellow_or_tan
+  - green
+  shine:
+  - glassy
+  broken_edge:
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+epidote:
+  prior: 2.0
+  hardness:
+  - hard
+  heft:
+  - average
+  - heavy_for_size
+  main_colour:
+  - black
+  - yellow_or_tan
+  - green
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - prismatic_points
+  - needles_fibrous
+  - massive_granular
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+talc:
+  prior: 2.0
+  hardness:
+  - very_soft
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - black
+  - red_or_brown
+  - green
+  shine:
+  - pearly_silky
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - splits_into_sheets
+  - rough_blocky
+  transparency:
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - needles_fibrous
+  - plates_sheets
+  tenacity:
+  - sectile
+  streak:
+  - white_or_clear
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'no'
+serpentine:
+  prior: 2.0
+  hardness:
+  - medium
+  heft:
+  - average
+  main_colour:
+  - grey
+  - green
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  crystal_shape:
+  - plates_sheets
+  - massive_granular
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+kaolinite:
+  prior: 2.5
+  hardness:
+  - very_soft
+  heft:
+  - light_for_size
+  - average
+  main_colour:
+  - white_or_clear
+  - red_or_brown
+  - yellow_or_tan
+  - blue
+  shine:
+  - dull_earthy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  crystal_shape:
+  - massive_granular
+  tenacity:
+  - elastic_flexible
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+garnet:
+  prior: 2.0
+  hardness:
+  - hard
+  main_colour:
+  - black
+  - red_or_brown
+  - purple
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+kyanite:
+  prior: 1.2
+  hardness:
+  - medium
+  - hard
+  heft:
+  - average
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  - pink
+  shine:
+  - glassy
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - needles_fibrous
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+staurolite:
+  prior: 1.2
+  hardness:
+  - hard
+  heft:
+  - heavy_for_size
+  main_colour:
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - blue
+  - gold_metallic
+  shine:
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - prismatic_points
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+andalusite:
+  prior: 1.0
+  hardness:
+  - hard
+  heft:
+  - average
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - yellow_or_tan
+  - green
+  - pink
+  - purple
+  shine:
+  - glassy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - prismatic_points
+  - needles_fibrous
+  - massive_granular
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+sillimanite:
+  prior: 1.0
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - needles_fibrous
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+actinolite:
+  prior: 1.2
+  hardness:
+  - medium
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - black
+  - green
+  - blue
+  shine:
+  - glassy
+  - dull_earthy
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - needles_fibrous
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+tremolite:
+  prior: 1.2
+  hardness:
+  - medium
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - yellow_or_tan
+  - green
+  - pink
+  - purple
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - needles_fibrous
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+diopside:
+  prior: 1.2
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - black
+  - red_or_brown
+  - green
+  - blue
+  - purple
+  shine:
+  - glassy
+  - dull_earthy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  crystal_shape:
+  - prismatic_points
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+wollastonite:
+  prior: 1.0
+  hardness:
+  - medium
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  shine:
+  - glassy
+  - dull_earthy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - needles_fibrous
+  - plates_sheets
+  - massive_granular
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+zircon:
+  prior: 1.0
+  hardness:
+  - hard
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+titanite:
+  prior: 1.0
+  hardness:
+  - medium
+  heft:
+  - average
+  - heavy_for_size
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - massive_granular
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+nepheline:
+  prior: 1.0
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  crystal_shape:
+  - prismatic_points
+  - massive_granular
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+leucite:
+  prior: 0.8
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  shine:
+  - glassy
+  broken_edge:
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+sodalite:
+  prior: 1.0
+  hardness:
+  - hard
+  heft:
+  - light_for_size
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - yellow_or_tan
+  - green
+  - blue
+  - purple
+  shine:
+  - glassy
+  - dull_earthy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+labradorite:
+  prior: 1.5
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  - green
+  - blue
+  - pink
+  - purple
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - massive_granular
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+amazonite:
+  prior: 1.0
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - green
+  - blue
+  shine:
+  - glassy
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - translucent
+  - opaque
+  crystal_shape:
+  - prismatic_points
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+moonstone:
+  prior: 0.8
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  - green
+  - blue
+  - pink
+  shine:
+  - glassy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+tourmaline:
+  prior: 1.5
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  - pink
+  - purple
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - translucent
+  - opaque
+  crystal_shape:
+  - needles_fibrous
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+beryl:
+  prior: 1.0
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - yellow_or_tan
+  - green
+  - blue
+  - pink
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+topaz:
+  prior: 1.0
+  hardness:
+  - hard
+  heft:
+  - average
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  - pink
+  shine:
+  - glassy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  crystal_shape:
+  - prismatic_points
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+cordierite:
+  prior: 0.8
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  - blue
+  - purple
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+prehnite:
+  prior: 1.0
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - yellow_or_tan
+  - green
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - rounded_botryoidal
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+natrolite:
+  prior: 0.8
+  hardness:
+  - medium
+  - hard
+  heft:
+  - light_for_size
+  - average
+  main_colour:
+  - white_or_clear
+  - pink
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - needles_fibrous
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+chrysocolla:
+  prior: 1.2
+  hardness:
+  - soft
+  - medium
+  - hard
+  heft:
+  - light_for_size
+  - average
+  main_colour:
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  shine:
+  - glassy
+  - dull_earthy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - translucent
+  - opaque
+  crystal_shape:
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  - sectile
+  streak:
+  - white_or_clear
+  - green_or_blue
+  holes:
+  - none
+  magnetic:
+  - 'no'
+rhodonite:
+  prior: 1.0
+  hardness:
+  - hard
+  heft:
+  - average
+  - heavy_for_size
+  main_colour:
+  - grey
+  - red_or_brown
+  - yellow_or_tan
+  - pink
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - massive_granular
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+spodumene:
+  prior: 0.8
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - yellow_or_tan
+  - green
+  - pink
+  - purple
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  crystal_shape:
+  - prismatic_points
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+lepidolite:
+  prior: 1.0
+  hardness:
+  - soft
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  - pink
+  - purple
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  - plates_sheets
+  - massive_granular
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+glauconite:
+  prior: 1.2
+  hardness:
+  - very_soft
+  heft:
+  - average
+  main_colour:
+  - yellow_or_tan
+  - green
+  - blue
+  shine:
+  - dull_earthy
+  broken_edge:
+  - flat_shiny_faces
+  transparency:
+  - translucent
+  - opaque
+  crystal_shape:
+  - plates_sheets
+  streak:
+  - green_or_blue
+  holes:
+  - none
+  magnetic:
+  - 'no'
+jadeite:
+  prior: 0.6
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - black
+  - green
+  - blue
+  - purple
+  - many_colours
+  shine:
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - needles_fibrous
+  - massive_granular
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+nephrite:
+  prior: 0.8
+  hardness:
+  - hard
+  main_colour:
+  - white_or_clear
+  - grey
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  shine:
+  - dull_earthy
+  broken_edge:
+  - rough_blocky
+  - crumbles_to_grains
+  crystal_shape:
+  - massive_granular
+  holes:
+  - none
+  magnetic:
+  - 'no'
+vesuvianite:
+  prior: 0.8
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  - pink
+  - purple
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+chrysoprase:
+  prior: 0.6
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - green
+  shine:
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  - crumbles_to_grains
+  transparency:
+  - transparent
+  - opaque
+  tenacity:
+  - brittle
+  holes:
+  - none
+  magnetic:
+  - 'no'
+chalcedony:
+  prior: 2.5
+  hardness:
+  - hard
+  heft:
+  - average
+  shine:
+  - glassy
+  - dull_earthy
+  - pearly_silky
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - translucent
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+opal:
+  prior: 1.0
+  hardness:
+  - hard
+  main_colour:
+  - white_or_clear
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  - pink
+  shine:
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  - opaque
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+calcite:
+  prior: 5.0
+  hardness:
+  - soft
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+dolomite:
+  prior: 4.0
+  hardness:
+  - medium
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - pink
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - curved_shell_shaped
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+siderite:
+  prior: 1.5
+  hardness:
+  - medium
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+magnesite:
+  prior: 1.2
+  hardness:
+  - medium
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - red_or_brown
+  - yellow_or_tan
+  - pink
+  - purple
+  shine:
+  - glassy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+rhodochrosite:
+  prior: 0.8
+  hardness:
+  - medium
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  - yellow_or_tan
+  - pink
+  - many_colours
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  - needles_fibrous
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+malachite:
+  prior: 1.5
+  hardness:
+  - medium
+  heft:
+  - average
+  - heavy_for_size
+  main_colour:
+  - black
+  - green
+  - many_colours
+  shine:
+  - glassy
+  - dull_earthy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - translucent
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  - needles_fibrous
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - green_or_blue
+  holes:
+  - none
+  magnetic:
+  - 'no'
+azurite:
+  prior: 1.2
+  hardness:
+  - medium
+  heft:
+  - heavy_for_size
+  main_colour:
+  - black
+  - blue
+  shine:
+  - glassy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - green_or_blue
+  holes:
+  - none
+  magnetic:
+  - 'no'
+smithsonite:
+  prior: 0.8
+  hardness:
+  - medium
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  - pink
+  - purple
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - translucent
+  crystal_shape:
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+cerussite:
+  prior: 0.8
+  hardness:
+  - soft
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - green
+  - blue
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - massive_granular
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+gypsum:
+  prior: 3.5
+  hardness:
+  - very_soft
+  heft:
+  - light_for_size
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - blue
+  - pink
+  shine:
+  - glassy
+  - pearly_silky
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - massive_granular
+  tenacity:
+  - elastic_flexible
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+anhydrite:
+  prior: 1.5
+  hardness:
+  - soft
+  - medium
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  - blue
+  - pink
+  - purple
+  shine:
+  - glassy
+  - pearly_silky
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  - needles_fibrous
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+barite:
+  prior: 2.0
+  hardness:
+  - soft
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  - yellow_or_tan
+  - blue
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  - needles_fibrous
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+celestine:
+  prior: 1.0
+  hardness:
+  - soft
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - black
+  - red_or_brown
+  - green
+  - blue
+  - pink
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  - needles_fibrous
+  - plates_sheets
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+halite:
+  prior: 2.0
+  hardness:
+  - very_soft
+  heft:
+  - light_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  shine:
+  - glassy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - needles_fibrous
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+fluorite:
+  prior: 1.8
+  hardness:
+  - medium
+  heft:
+  - average
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  - pink
+  - purple
+  - gold_metallic
+  shine:
+  - glassy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - needles_fibrous
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+sylvite:
+  prior: 0.8
+  hardness:
+  - very_soft
+  heft:
+  - light_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  - blue
+  shine:
+  - glassy
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - massive_granular
+  tenacity:
+  - brittle
+  - malleable_ductile
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+apatite:
+  prior: 1.8
+  hardness:
+  - medium
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  - pink
+  - purple
+  shine:
+  - glassy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  - massive_granular
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+turquoise:
+  prior: 0.8
+  hardness:
+  - medium
+  - hard
+  heft:
+  - average
+  shine:
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  transparency:
+  - opaque
+  crystal_shape:
+  - rounded_botryoidal
+  - massive_granular
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+wavellite:
+  prior: 0.7
+  hardness:
+  - medium
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  shine:
+  - glassy
+  - pearly_silky
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - translucent
+  crystal_shape:
+  - rounded_botryoidal
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+pyromorphite:
+  prior: 0.6
+  hardness:
+  - medium
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - needles_fibrous
+  - rounded_botryoidal
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+vivianite:
+  prior: 0.7
+  hardness:
+  - very_soft
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - black
+  - green
+  - blue
+  shine:
+  - glassy
+  - dull_earthy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - elastic_flexible
+  - sectile
+  streak:
+  - white_or_clear
+  - black_or_grey
+  - red_or_brown
+  - green_or_blue
+  holes:
+  - none
+  magnetic:
+  - 'no'
+monazite:
+  prior: 0.6
+  hardness:
+  - medium
+  heft:
+  - heavy_for_size
+  main_colour:
+  - grey
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  - pink
+  - purple
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - translucent
+  - opaque
+  crystal_shape:
+  - prismatic_points
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+ulexite:
+  prior: 0.6
+  hardness:
+  - very_soft
+  - soft
+  heft:
+  - light_for_size
+  main_colour:
+  - white_or_clear
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - needles_fibrous
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+hematite:
+  prior: 3.0
+  hardness:
+  - hard
+  heft:
+  - heavy_for_size
+  main_colour:
+  - grey
+  - black
+  - red_or_brown
+  - silver_metallic
+  shine:
+  - metallic
+  - glassy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  - needles_fibrous
+  - plates_sheets
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - black_or_grey
+  - red_or_brown
+  holes:
+  - none
+magnetite:
+  prior: 2.5
+  hardness:
+  - hard
+  heft:
+  - heavy_for_size
+  main_colour:
+  - grey
+  - black
+  shine:
+  - metallic
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'yes'
+goethite:
+  prior: 2.5
+  hardness:
+  - medium
+  heft:
+  - average
+  - heavy_for_size
+  main_colour:
+  - black
+  - red_or_brown
+  shine:
+  - glassy
+  - dull_earthy
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  crystal_shape:
+  - needles_fibrous
+  - rounded_botryoidal
+  - massive_granular
+  streak:
+  - red_or_brown
+  - yellow
+  holes:
+  - none
+  magnetic:
+  - 'no'
+limonite:
+  prior: 2.5
+  hardness:
+  - medium
+  heft:
+  - average
+  - heavy_for_size
+  main_colour:
+  - red_or_brown
+  - yellow_or_tan
+  shine:
+  - dull_earthy
+  broken_edge:
+  - rough_blocky
+  transparency:
+  - opaque
+  streak:
+  - red_or_brown
+  holes:
+  - none
+  magnetic:
+  - 'no'
+ilmenite:
+  prior: 1.5
+  hardness:
+  - medium
+  - hard
+  heft:
+  - heavy_for_size
+  main_colour:
+  - grey
+  - black
+  shine:
+  - metallic
+  broken_edge:
+  - curved_shell_shaped
+  transparency:
+  - opaque
+  crystal_shape:
+  - plates_sheets
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - black_or_grey
+  holes:
+  - none
+chromite:
+  prior: 1.0
+  hardness:
+  - medium
+  - hard
+  heft:
+  - heavy_for_size
+  main_colour:
+  - black
+  - red_or_brown
+  shine:
+  - metallic
+  - dull_earthy
+  - waxy_greasy
+  broken_edge:
+  - rough_blocky
+  transparency:
+  - translucent
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - red_or_brown
+  holes:
+  - none
+rutile:
+  prior: 1.2
+  hardness:
+  - hard
+  heft:
+  - heavy_for_size
+  main_colour:
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  - purple
+  shine:
+  - metallic
+  - glassy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - prismatic_points
+  - needles_fibrous
+  streak:
+  - black_or_grey
+  - red_or_brown
+  holes:
+  - none
+  magnetic:
+  - 'no'
+cassiterite:
+  prior: 1.0
+  hardness:
+  - hard
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  shine:
+  - metallic
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - prismatic_points
+  - needles_fibrous
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+corundum:
+  prior: 1.0
+  hardness:
+  - hard
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  - pink
+  - purple
+  - gold_metallic
+  shine:
+  - glassy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+spinel:
+  prior: 0.8
+  hardness:
+  - hard
+  heft:
+  - average
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - black
+  - red_or_brown
+  - green
+  - blue
+  - pink
+  - purple
+  shine:
+  - glassy
+  broken_edge:
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+pyrolusite:
+  prior: 1.2
+  hardness:
+  - very_soft
+  - soft
+  - medium
+  - hard
+  heft:
+  - heavy_for_size
+  main_colour:
+  - grey
+  - black
+  shine:
+  - metallic
+  - dull_earthy
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  crystal_shape:
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'no'
+cuprite:
+  prior: 0.8
+  hardness:
+  - medium
+  heft:
+  - heavy_for_size
+  main_colour:
+  - black
+  - red_or_brown
+  shine:
+  - metallic
+  - glassy
+  - dull_earthy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  - needles_fibrous
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - red_or_brown
+  holes:
+  - none
+  magnetic:
+  - 'no'
+uraninite:
+  prior: 0.4
+  hardness:
+  - medium
+  - hard
+  heft:
+  - heavy_for_size
+  main_colour:
+  - grey
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - silver_metallic
+  shine:
+  - metallic
+  - dull_earthy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  - rounded_botryoidal
+  - massive_granular
+  streak:
+  - black_or_grey
+  - green_or_blue
+  holes:
+  - none
+  magnetic:
+  - 'no'
+brucite:
+  prior: 0.8
+  hardness:
+  - soft
+  heft:
+  - average
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  shine:
+  - glassy
+  - pearly_silky
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - transparent
+  crystal_shape:
+  - cubic_blocky
+  - needles_fibrous
+  - plates_sheets
+  - massive_granular
+  tenacity:
+  - sectile
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+zincite:
+  prior: 0.5
+  hardness:
+  - medium
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - red_or_brown
+  holes:
+  - none
+  magnetic:
+  - 'no'
+pyrite:
+  prior: 3.0
+  hardness:
+  - hard
+  heft:
+  - heavy_for_size
+  main_colour:
+  - yellow_or_tan
+  - gold_metallic
+  - many_colours
+  shine:
+  - metallic
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'no'
+marcasite:
+  prior: 1.2
+  hardness:
+  - hard
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - red_or_brown
+  - yellow_or_tan
+  - silver_metallic
+  - many_colours
+  shine:
+  - metallic
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  - rounded_botryoidal
+  tenacity:
+  - brittle
+  streak:
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'no'
+pyrrhotite:
+  prior: 1.2
+  hardness:
+  - medium
+  heft:
+  - heavy_for_size
+  main_colour:
+  - black
+  - red_or_brown
+  shine:
+  - metallic
+  broken_edge:
+  - rough_blocky
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  - massive_granular
+  streak:
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'yes'
+chalcopyrite:
+  prior: 2.0
+  hardness:
+  - medium
+  heft:
+  - heavy_for_size
+  main_colour:
+  - yellow_or_tan
+  - gold_metallic
+  - many_colours
+  shine:
+  - metallic
+  broken_edge:
+  - rough_blocky
+  transparency:
+  - opaque
+  crystal_shape:
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'no'
+bornite:
+  prior: 1.2
+  hardness:
+  - soft
+  heft:
+  - heavy_for_size
+  main_colour:
+  - red_or_brown
+  - purple
+  shine:
+  - metallic
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'no'
+galena:
+  prior: 1.5
+  hardness:
+  - soft
+  heft:
+  - heavy_for_size
+  main_colour:
+  - grey
+  shine:
+  - metallic
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  transparency:
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  tenacity:
+  - brittle
+  streak:
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'no'
+sphalerite:
+  prior: 1.8
+  hardness:
+  - medium
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  - opaque
+  crystal_shape:
+  - prismatic_points
+  - massive_granular
+  streak:
+  - white_or_clear
+  - yellow
+  holes:
+  - none
+  magnetic:
+  - 'no'
+molybdenite:
+  prior: 1.0
+  hardness:
+  - very_soft
+  heft:
+  - heavy_for_size
+  main_colour:
+  - grey
+  - black
+  shine:
+  - metallic
+  broken_edge:
+  - flat_shiny_faces
+  transparency:
+  - translucent
+  - opaque
+  crystal_shape:
+  - prismatic_points
+  - plates_sheets
+  - massive_granular
+  tenacity:
+  - elastic_flexible
+  streak:
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'no'
+stibnite:
+  prior: 0.8
+  hardness:
+  - very_soft
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - silver_metallic
+  - many_colours
+  shine:
+  - metallic
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  transparency:
+  - opaque
+  crystal_shape:
+  - needles_fibrous
+  - massive_granular
+  tenacity:
+  - elastic_flexible
+  - sectile
+  streak:
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'no'
+cinnabar:
+  prior: 0.8
+  hardness:
+  - very_soft
+  heft:
+  - heavy_for_size
+  main_colour:
+  - grey
+  - red_or_brown
+  - silver_metallic
+  shine:
+  - glassy
+  - dull_earthy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  crystal_shape:
+  - cubic_blocky
+  - massive_granular
+  tenacity:
+  - sectile
+  holes:
+  - none
+  magnetic:
+  - 'no'
+realgar:
+  prior: 0.6
+  hardness:
+  - very_soft
+  heft:
+  - average
+  - heavy_for_size
+  main_colour:
+  - grey
+  - red_or_brown
+  - yellow_or_tan
+  shine:
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  transparency:
+  - transparent
+  crystal_shape:
+  - prismatic_points
+  - massive_granular
+  tenacity:
+  - brittle
+  - sectile
+  streak:
+  - red_or_brown
+  holes:
+  - none
+  magnetic:
+  - 'no'
+orpiment:
+  prior: 0.6
+  hardness:
+  - very_soft
+  heft:
+  - average
+  - heavy_for_size
+  main_colour:
+  - yellow_or_tan
+  - gold_metallic
+  shine:
+  - pearly_silky
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  transparency:
+  - transparent
+  crystal_shape:
+  - prismatic_points
+  - needles_fibrous
+  - plates_sheets
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - sectile
+  streak:
+  - white_or_clear
+  - yellow
+  holes:
+  - none
+  magnetic:
+  - 'no'
+arsenopyrite:
+  prior: 1.0
+  hardness:
+  - hard
+  heft:
+  - heavy_for_size
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - opaque
+  crystal_shape:
+  - prismatic_points
+  - needles_fibrous
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'no'
+cobaltite:
+  prior: 0.5
+  hardness:
+  - medium
+  - hard
+  main_colour:
+  - white_or_clear
+  - grey
+  - black
+  - purple
+  - silver_metallic
+  shine:
+  - metallic
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - opaque
+  crystal_shape:
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'no'
+covellite:
+  prior: 0.7
+  hardness:
+  - very_soft
+  heft:
+  - heavy_for_size
+  main_colour:
+  - red_or_brown
+  - yellow_or_tan
+  - blue
+  - gold_metallic
+  - many_colours
+  shine:
+  - metallic
+  - dull_earthy
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  transparency:
+  - opaque
+  crystal_shape:
+  - prismatic_points
+  - plates_sheets
+  - massive_granular
+  tenacity:
+  - elastic_flexible
+  streak:
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'no'
+chalcocite:
+  prior: 0.8
+  hardness:
+  - soft
+  heft:
+  - heavy_for_size
+  main_colour:
+  - grey
+  - black
+  shine:
+  - metallic
+  broken_edge:
+  - curved_shell_shaped
+  transparency:
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  - massive_granular
+  tenacity:
+  - brittle
+  - sectile
+  streak:
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'no'
+pentlandite:
+  prior: 0.6
+  heft:
+  - heavy_for_size
+  shine:
+  - metallic
+  broken_edge:
+  - curved_shell_shaped
+  transparency:
+  - opaque
+  crystal_shape:
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - black_or_grey
+  - red_or_brown
+  holes:
+  - none
+  magnetic:
+  - 'no'
+tetrahedrite:
+  prior: 0.7
+  hardness:
+  - medium
+  heft:
+  - heavy_for_size
+  main_colour:
+  - grey
+  - silver_metallic
+  shine:
+  - metallic
+  - glassy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - opaque
+  crystal_shape:
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - black_or_grey
+  - red_or_brown
+  holes:
+  - none
+  magnetic:
+  - 'no'
+scheelite:
+  prior: 0.8
+  hardness:
+  - medium
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - gold_metallic
+  shine:
+  - glassy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - prismatic_points
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+wolframite:
+  prior: 0.7
+  hardness:
+  - medium
+  heft:
+  - heavy_for_size
+  main_colour:
+  - black
+  shine:
+  - metallic
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  streak:
+  - red_or_brown
+  holes:
+  - none
+  magnetic:
+  - 'no'
+wulfenite:
+  prior: 0.7
+  hardness:
+  - soft
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  - prismatic_points
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+vanadinite:
+  prior: 0.7
+  hardness:
+  - soft
+  - medium
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - grey
+  - red_or_brown
+  - yellow_or_tan
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  - opaque
+  crystal_shape:
+  - prismatic_points
+  - needles_fibrous
+  - rounded_botryoidal
+  tenacity:
+  - brittle
+  streak:
+  - yellow
+  holes:
+  - none
+  magnetic:
+  - 'no'
+crocoite:
+  prior: 0.5
+  hardness:
+  - soft
+  heft:
+  - heavy_for_size
+  main_colour:
+  - red_or_brown
+  - yellow_or_tan
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - flat_shiny_faces
+  - curved_shell_shaped
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - needles_fibrous
+  tenacity:
+  - sectile
+  streak:
+  - red_or_brown
+  holes:
+  - none
+  magnetic:
+  - 'no'
+native_copper:
+  prior: 1.0
+  hardness:
+  - soft
+  heft:
+  - heavy_for_size
+  main_colour:
+  - red_or_brown
+  - pink
+  shine:
+  - metallic
+  broken_edge:
+  - rough_blocky
+  transparency:
+  - opaque
+  crystal_shape:
+  - massive_granular
+  tenacity:
+  - malleable_ductile
+  streak:
+  - red_or_brown
+  holes:
+  - none
+  magnetic:
+  - 'no'
+graphite:
+  prior: 1.8
+  hardness:
+  - very_soft
+  heft:
+  - light_for_size
+  - average
+  main_colour:
+  - grey
+  - black
+  - blue
+  - silver_metallic
+  shine:
+  - metallic
+  - dull_earthy
+  broken_edge:
+  - flat_shiny_faces
+  - splits_into_sheets
+  - rough_blocky
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - cubic_blocky
+  - plates_sheets
+  - massive_granular
+  tenacity:
+  - elastic_flexible
+  - sectile
+  streak:
+  - black_or_grey
+  holes:
+  - none
+  magnetic:
+  - 'no'
+diamond:
+  prior: 0.4
+  hardness:
+  - hard
+  main_colour:
+  - white_or_clear
+  - grey
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - blue
+  - pink
+  - purple
+  shine:
+  - glassy
+  broken_edge:
+  - flat_shiny_faces
+  - rough_blocky
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - cubic_blocky
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+amethyst:
+  prior: 1.5
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - black
+  - purple
+  shine:
+  - glassy
+  broken_edge:
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+citrine:
+  prior: 0.8
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - grey
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - purple
+  shine:
+  - glassy
+  broken_edge:
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - massive_granular
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+smoky_quartz:
+  prior: 1.2
+  hardness:
+  - hard
+  heft:
+  - average
+  shine:
+  - glassy
+  - dull_earthy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - opaque
+  crystal_shape:
+  - rounded_botryoidal
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+rose_quartz:
+  prior: 1.5
+  hardness:
+  - hard
+  heft:
+  - average
+  main_colour:
+  - pink
+  shine:
+  - glassy
+  broken_edge:
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - prismatic_points
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+lapis_lazuli_lazurite:
+  prior: 0.7
+  hardness:
+  - medium
+  heft:
+  - average
+  main_colour:
+  - blue
+  - purple
+  shine:
+  - glassy
+  broken_edge:
+  - rough_blocky
+  transparency:
+  - translucent
+  - opaque
+  crystal_shape:
+  - massive_granular
+  tenacity:
+  - brittle
+  holes:
+  - none
+  magnetic:
+  - 'no'
+peridot:
+  prior: 0.8
+  hardness:
+  - hard
+  heft:
+  - average
+  - heavy_for_size
+  main_colour:
+  - yellow_or_tan
+  - green
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+pyrope:
+  prior: 0.8
+  hardness:
+  - hard
+  main_colour:
+  - black
+  - red_or_brown
+  - green
+  - pink
+  - purple
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  crystal_shape:
+  - cubic_blocky
+  - massive_granular
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'
+grossular:
+  prior: 0.8
+  hardness:
+  - hard
+  heft:
+  - heavy_for_size
+  main_colour:
+  - white_or_clear
+  - black
+  - red_or_brown
+  - yellow_or_tan
+  - green
+  - pink
+  shine:
+  - glassy
+  - waxy_greasy
+  broken_edge:
+  - curved_shell_shaped
+  - rough_blocky
+  streak:
+  - red_or_brown
+  holes:
+  - none
+  magnetic:
+  - 'no'
+spessartine:
+  prior: 0.6
+  hardness:
+  - hard
+  heft:
+  - heavy_for_size
+  main_colour:
+  - red_or_brown
+  - yellow_or_tan
+  shine:
+  - glassy
+  broken_edge:
+  - curved_shell_shaped
+  transparency:
+  - transparent
+  - translucent
+  crystal_shape:
+  - massive_granular
+  tenacity:
+  - brittle
+  streak:
+  - white_or_clear
+  holes:
+  - none
+  magnetic:
+  - 'no'

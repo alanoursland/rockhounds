@@ -1,0 +1,139 @@
+hardness:
+  prompt: Try to scratch a fresh surface. What is the softest thing that leaves a
+    mark?
+  kind: quantized
+  boundaries:
+  - 1.0
+  - 2.5
+  - 3.5
+  - 5.5
+  - 10.0
+  cost: 2
+  options:
+  - label: My fingernail scratches it
+    value: 2.0
+  - label: A coin scratches it, fingernail doesn't
+    value: 3.0
+  - label: A steel key scratches it, a coin doesn't
+    value: 4.5
+  - label: Nothing marks it, and it scratches glass
+    value: 7.0
+appearance:
+  prompt: Looking at the whole rock, which describes it best?
+  cost: 1
+  values:
+    one_solid_material: All one material, no separate grains or crystals visible
+    speckled_grains: Speckled -- you can see separate grains of different colours
+    layered_striped: Layers, bands or stripes running through it
+    crystals_in_finer_rock: Larger crystals sitting in a finer-grained background
+    glassy_smooth: Smooth and glassy, like a broken bottle
+    sandy_grains: Made of sand-sized grains stuck together
+    pebbles_in_matrix: Whole pebbles or fragments cemented together
+main_colour:
+  prompt: What is its main colour?
+  cost: 1
+  values:
+    white_or_clear: White or colourless
+    grey: Grey
+    black: Black or very dark
+    red_or_brown: Red, rust or brown
+    yellow_or_tan: Yellow, cream or tan
+    green: Green
+    pink: Pink
+    purple: Purple
+    silver_metallic: Silvery, like metal
+    gold_metallic: Brassy gold, like metal
+    many_colours: Several distinct colours
+    blue: Blue or turquoise
+shine:
+  prompt: How does the surface catch the light?
+  cost: 1
+  values:
+    metallic: Like polished metal
+    glassy: Glassy or sparkly, like quartz
+    dull_earthy: Dull, like a house brick
+    pearly_silky: Pearly or silky sheen
+    waxy_greasy: Waxy or greasy looking
+heft:
+  prompt: Pick it up. How heavy does it feel for its size?
+  cost: 1
+  values:
+    light_for_size: Surprisingly light
+    average: About what you'd expect
+    heavy_for_size: Surprisingly heavy
+broken_edge:
+  prompt: Find a broken edge or corner. What does the break look like?
+  cost: 1
+  values:
+    flat_shiny_faces: Flat, shiny faces meeting at angles
+    curved_shell_shaped: Smooth curved scoops, like broken glass
+    splits_into_sheets: Peels or splits into thin flat sheets
+    rough_blocky: Rough and blocky, no pattern
+    crumbles_to_grains: Crumbles into loose grains
+holes:
+  prompt: Does it have holes or bubbles in it?
+  cost: 1
+  values:
+    none: No holes
+    small_holes: Scattered small holes
+    very_bubbly: Full of bubbles, like a sponge
+feel:
+  prompt: How does it feel to the fingertips?
+  cost: 1
+  values:
+    rough: Rough
+    smooth: Smooth
+    soapy_slippery: Soapy or slippery
+    gritty: Gritty, grains come off on your hand
+found_where:
+  prompt: Where did you pick it up?
+  cost: 1
+  values:
+    beach_or_river: Beach, riverbed or stream
+    mountain_or_cliff: Mountain, cliff or rocky outcrop
+    desert: Desert or dry open ground
+    roadcut_or_quarry: Roadcut, quarry or construction site
+    field_or_soil: Field, garden or ploughed soil
+    volcanic_area: Somewhere volcanic
+    unknown: Not sure
+magnetic:
+  prompt: Hold your phone's compass next to it. Does the needle swing?
+  cost: 4
+  values:
+    'yes': The needle moves
+    'no': No effect
+transparency:
+  prompt: Hold a thin edge up to the light. Does light pass through it?
+  cost: 1
+  values:
+    transparent: Transparent (you can see through it)
+    translucent: Translucent (glows at thin edges, cloudy)
+    opaque: Opaque (blocks light completely)
+crystal_shape:
+  prompt: Do you see a recognizable crystal shape or growth pattern?
+  cost: 1
+  values:
+    cubic_blocky: Cubes, octahedra, or blocky flat-sided crystals
+    prismatic_points: Elongated prisms, columns, or pointed crystals
+    needles_fibrous: Needles, blades, or fibrous strands
+    plates_sheets: Flat plates, scales, or book-like sheets
+    rounded_botryoidal: Rounded grape-like, kidney-shaped, or crusty bumps
+    massive_granular: Massive or granular chunk, no obvious crystal form
+tenacity:
+  prompt: How does it behave when scratched, bent, or tapped?
+  cost: 2
+  values:
+    brittle: Brittle (chips or shatters cleanly)
+    elastic_flexible: Flexible or springy thin sheets/fibres
+    malleable_ductile: Dents or bends like soft metal without breaking
+    sectile: Can be shaved with a knife blade
+streak:
+  prompt: If you rub it on unglazed porcelain (back of a tile), what colour powder
+    does it leave?
+  cost: 3
+  values:
+    white_or_clear: White or colourless
+    black_or_grey: Black or dark grey
+    red_or_brown: Red, rust, or brown
+    yellow: Yellow or ochre
+    green_or_blue: Green or blue

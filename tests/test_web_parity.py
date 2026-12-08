@@ -216,3 +216,38 @@ def test_edge_case_parity(parity_bundle, job_id):
         py_cf = py_s.counterfactuals()
         js_cf = [(c["question"], c["alternative"], c["becomes"]) for c in js_r["counterfactuals"]]
         assert js_cf == py_cf
+
+
+def test_expanded_circuit_parity():
+    expanded_dist = os.path.join(REPO_ROOT, "web", "dist_expanded")
+    exp_circuit = os.path.join(expanded_dist, "rocks.circuit.json")
+    exp_ui = os.path.join(expanded_dist, "rocks.ui.json")
+    if not os.path.exists(exp_circuit):
+        pytest.skip("expanded circuit not built")
+
+    py_s = Session.load(expanded_dist)
+    py_post = {c.name: c.posterior for c in py_s.posterior()}
+    py_voi = py_s.value_of_information()
+
+    with open(exp_ui, "r", encoding="utf-8") as fh:
+        declared = json.load(fh)["declared_priors"]
+    for rock, want in declared.items():
+        assert py_post[rock] == pytest.approx(want, abs=1e-12), rock
+
+    proc = subprocess.run(
+        ["node", "-e", NODE_DRIVER, EVAL_JS, exp_circuit, exp_ui],
+        input=json.dumps({"jobs": [{"id": "zero", "answers": [], "voi": True, "discriminators": False, "counterfactuals": False}]}),
+        text=True,
+        capture_output=True,
+    )
+    assert proc.returncode == 0, proc.stderr
+    js_r = json.loads(proc.stdout)["zero"]
+
+    assert set(js_r["posterior"]) == set(py_post)
+    for rock, val in py_post.items():
+        assert js_r["posterior"][rock] == pytest.approx(val, abs=1e-10), rock
+
+    assert [r["question"] for r in js_r["voi"]] == [n for n, _, _ in py_voi]
+    for js_item, (qname, voi, vpc) in zip(js_r["voi"], py_voi):
+        assert js_item["voi"] == pytest.approx(voi, abs=1e-10), qname
+        assert js_item["voiPerCost"] == pytest.approx(vpc, abs=1e-10), qname
